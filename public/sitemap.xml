@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>/age-and-birthday/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/age-calculator/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/birthday-countdown/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/age-difference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/age-on-date/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/pet-age-calculator/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/date-calculators/date-difference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/days-between/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/weeks-between/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/add-days/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/subtract-days/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/leap-year/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/time-duration/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/days-until/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/business-days/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/date-calculators/weekday-finder/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/life-milestones/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/life-statistics/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/day-of-birth/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>/all-tools/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>/about/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>/contact/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>/privacy-policy/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>/terms-of-use/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

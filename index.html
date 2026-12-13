@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgeVersal</title>
+    <meta
+      name="description"
+      content="Calculate your exact age, track birthday countdowns, measure date and time intervals, and uncover meaningful life milestones with AgeVersal."
+    />
+    <meta name="application-name" content="AgeVersal" />
+    <meta name="apple-mobile-web-app-title" content="AgeVersal" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#F8F7F3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AgeVersal" />
+    <meta property="og:title" content="AgeVersal — Your Age. Your Time. Your Story." />
+    <meta
+      property="og:description"
+      content="Precision age calculators, birthday countdowns, exact Gregorian date arithmetic, and life milestone explorers."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="AgeVersal — Precision Age, Birthday &amp; Date Calculators" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AgeVersal — Every Moment Has a Story." />
+    <meta
+      name="twitter:description"
+      content="Calculate your exact age in years, months, and days, count down to your next birthday, and explore life milestones."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+    <meta name="twitter:image:alt" content="AgeVersal — Precision Age, Birthday &amp; Date Calculators" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ageversal_theme') || localStorage.getItem('ageverse_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (!saved && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AgeVersal",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "image": "/og-image.png",
+        "description": "Precision age calculators, birthday countdowns, date and time utilities, and life milestone explorers.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F7F3] text-[#191919] dark:bg-[#09090B] dark:text-[#FAF8F2] antialiased selection:bg-[#B58B4C]/25 dark:selection:bg-[#F5C451]/30 selection:text-[#191919] dark:selection:text-[#FAF8F2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
